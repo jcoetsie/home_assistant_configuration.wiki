@@ -18,19 +18,19 @@ Following areas are defined in my house:
 - master bedroom - slaapkamer
 - mezzanine - mezzanine
 - orangery - orangerie
-- marie bedroom - slaapkamer marie
-- pool house
+- ground floor bedroom - slaapkamer marie
+- pool house - pool house
 
 ### Outside
 
-- front porch
-- garage
-- pergola
-- courtyard
-- driveway
-- parking
-- boiler room
-- technical room
-- garden
-- pool area
-- pond garden
+- front porch - voortuin
+- garage - garage
+- pergola - pergola
+- courtyard - terras
+- driveway - oprit
+- parking - parking
+- boiler room - ketelkot
+- technical room - technisch kot
+- garden - tuin
+- pool area - zwembad
+- pond garden - vijvertuin
