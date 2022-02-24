@@ -1,5 +1,3 @@
-# Naming Convention
-
 To allow for consistency it is necessary to have some naming convention.
 
 ## Sensors
