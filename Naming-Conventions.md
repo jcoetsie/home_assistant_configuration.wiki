@@ -4,7 +4,7 @@ To allow for consistency it is necessary to have some naming convention.
 
 Sensors are named following:
 
-`area/function_what_protocol`
+`area_function_what_protocol`
 
 Some examples:
 
