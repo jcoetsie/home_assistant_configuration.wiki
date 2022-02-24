@@ -6,31 +6,35 @@ Following areas are defined in my house:
 
 ### Inside
 
-- living - living
-- kitchen - keuken
-- basement - kelder
-- laundry room - bijkeuken
-- hall - hal
-- guest toilet - gasten toilet
-- shower - douche
-- private toilet - privé toilet
-- bathroom - badkamer
-- master bedroom - slaapkamer
-- mezzanine - mezzanine
-- orangery - orangerie
-- ground floor bedroom - slaapkamer marie
-- pool house - pool house
+| id |English|Dutch|
+|----|-------|-----|
+| living | living | living |
+| kichen | kitchen | keuken |
+| basement | basement | kelder |
+| laundry_room | laundry room | bijkeuken |
+| hall | hall | hal |
+| guest_toilet | guest toilet | gasten toilet |
+| shower | shower | douche |
+| private_toilet | private toilet | privé toilet |
+| bathroom | bathroom | badkamer |
+| master_bedroom | master bedroom | slaapkamer |
+| mezzanine | mezzanine | mezzanine |
+| orangerie | orangery | orangerie |
+| ground_floor_bedroom | ground floor bedroom | slaapkamer marie |
+| pool_house | pool house| pool house |
 
 ### Outside
 
-- front porch - voortuin
-- garage - garage
-- pergola - pergola
-- courtyard - terras
-- driveway - oprit
-- parking - parking
-- boiler room - ketelkot
-- technical room - technisch kot
-- garden - tuin
-- pool area - zwembad
-- pond garden - vijvertuin
+| id |English|Dutch|
+|----|-------|-----|
+| front_porch | front porch | voortuin |
+| garage | garage | garage |
+| pergola | pergola | pergola |
+| courtyard | courtyard | terras |
+| driveway | driveway | oprit |
+| parking | parking | parking |
+| boiler_room | boiler room | ketelkot |
+| technical_room | technical room | technisch kot |
+| garden | garden | tuin |
+| pool_area | pool area | zwembad |
+| pond_garden | pond garden | vijvertuin |
